@@ -1,1 +1,1 @@
-test
+![Test](../images/resyn.png)
