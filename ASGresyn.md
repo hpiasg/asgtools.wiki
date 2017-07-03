@@ -1,1 +1,1 @@
-![Test](../images/resyn.png)
+![Test](images/resyn.png)
