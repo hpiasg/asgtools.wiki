@@ -2,7 +2,7 @@ ASGtools is a bundle of tools for generating asynchronous (clockless) circuits.
 
 ### Introduction ###
 
-[Balsa](http://apt.cs.manchester.ac.uk/ftp/pub/apt/balsa/) provides a design flow where asynchronous circuits are created from high-level specifications, but the syntax-driven translation often results in performance overhead. To improve this, we exploit the fact that bundled-data circuits can be divided into data and control path. Hence, tailored optimisation techniques can be applied to both paths separately. We have introduced this approach [here](http://ieeexplore.ieee.org/document/6598349/) and [here](http://ieeexplore.ieee.org/document/7584899/). 
+[Balsa](http://apt.cs.manchester.ac.uk/ftp/pub/apt/balsa/) provides a design flow where asynchronous circuits are created from high-level specifications, but the syntax-driven translation often results in performance overhead. To improve this, we exploit the fact that bundled-data circuits can be divided into data and control path. Hence, tailored optimisation techniques can be applied to both paths separately. We have introduced this approach [here](http://ieeexplore.ieee.org/document/6598349/) (control) and [here](http://ieeexplore.ieee.org/document/7584899/) (data). 
 
 ### Design Flow ###
 
